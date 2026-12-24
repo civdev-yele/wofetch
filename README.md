@@ -38,7 +38,7 @@ cmake --install build --config Release --prefix "$env:LOCALAPPDATA\wofetch"
 
 ```sh
 wofetch
-wofetch --theme amber
+wofetch --theme arch
 ```
 
 Подробнее: [docs/GUIDE.md](docs/GUIDE.md).
